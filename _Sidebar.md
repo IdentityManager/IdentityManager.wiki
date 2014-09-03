@@ -1,6 +1,6 @@
 * [Home](https://github.com/thinktecture/Thinktecture.IdentityManager/wiki)
    * [Architecture](https://github.com/thinktecture/Thinktecture.IdentityManager/wiki/Architecture)
-* [Installing and Hosting](https://github.com/thinktecture/Thinktecture.IdentityManager/wiki/Hosting)
+* [Installing and Hosting](https://github.com/thinktecture/Thinktecture.IdentityManager/wiki/Installing-and-Hosting)
 * [Configuration](https://github.com/thinktecture/Thinktecture.IdentityManager/wiki/Configuration)
    * [Security Configuration](https://github.com/thinktecture/Thinktecture.IdentityManager/wiki/Security-Configuration)
 * [IdentityManagerService](https://github.com/thinktecture/Thinktecture.IdentityManager/wiki/IdentityManagerService)
