@@ -3,4 +3,6 @@
 * [Hosting](https://github.com/thinktecture/Thinktecture.IdentityManager/wiki/Hosting)
 * [Configuration](https://github.com/thinktecture/Thinktecture.IdentityManager/wiki/Configuration)
    * [Security Configuration](https://github.com/thinktecture/Thinktecture.IdentityManager/wiki/Security-Configuration)
-      
+* [IdentityManagerService](https://github.com/thinktecture/Thinktecture.IdentityManager/wiki/IdentityManagerService)
+   * [MembershipReboot](https://github.com/thinktecture/Thinktecture.IdentityManager/wiki/MembershipReboot-IdentityManagerService)
+   * [ASP.NET Identity](https://github.com/thinktecture/Thinktecture.IdentityManager/wiki/ASP.NET-Identity-IdentityManagerService)
