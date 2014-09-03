@@ -6,6 +6,6 @@ IdentityManager is hosted as Katana middleware. It can be configured with the `U
 
 `IdentityManagerConfiguration` provides properties for configuring IdentityManager. This includes:
 
-* `IdentityManagerFactory` : Provides the factiry function which is invoked per-HTTP request to create an instance of the `IIdentityManagerService`. The `IIdentityManagerService` is the main service to back IdentityManager.
+* `IdentityManagerFactory` : Provides the factory function which is invoked per-HTTP request to create an instance of the `IIdentityManagerService`. The `IIdentityManagerService` is the main service to back IdentityManager.
 
 * `SecurityMode` : Enum to indicate the security mode of IdentityManager. Choices are `LocalMachine` where only requests running from `localhost` are allowed, or `OAuth2` where authentication is obtained from an OAuth2 authorization server 
