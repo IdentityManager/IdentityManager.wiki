@@ -36,7 +36,7 @@ IdentityManager properties are intended to either model .NET properties of entit
 
 Roles follow a similar pattern to the design of users.
 
-A role in IdentityManager is assumed to have a unique identifier (known as the subject), optionally a display name (known simply as name), and optionally a description (verbose text describing the purpose of the role). All of these data types are determined by the identity management library, but are modeled as `string` in IdentityManager for flexibility. These values are used when displaying the list of roles.
+A role in IdentityManager is assumed to have a unique identifier (known as the _subject_), optionally a display name (known simply as _name_), and optionally a _description_ (verbose text describing the purpose of the role). All of these data types are determined by the identity management library, but are modeled as `string` in IdentityManager for flexibility. These values are used when displaying the list of roles.
 
 Roles can also contain properties (as described above), but do not have claims.
 
