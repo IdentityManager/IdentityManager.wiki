@@ -15,3 +15,4 @@
    * `RoleClaimType` : The role claim type to use from the user's claims collection
    * `CreateProperties` : The `PropertyMetadata` for creating roles
    * `UpdateProperties` : The `PropertyMetadata` when editing roles
+
