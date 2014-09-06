@@ -10,4 +10,4 @@ When querying users via `QueryUsersAsync`, the user summary information is retur
 
 #### UserDetail
 
-When getting a user via `GetUserAsync`, the user's detailed information is returned as the `UserDetail` class.
+When getting a user via `GetUserAsync`, the user's detailed information is returned as the `UserDetail` class, which contains the [_claims_](https://github.com/thinktecture/Thinktecture.IdentityManager/wiki/Claims) and [_properties_](https://github.com/thinktecture/Thinktecture.IdentityManager/wiki/Properties).
