@@ -1,17 +1,17 @@
 ### Metadata
 
-Metadata defines the operations and properties allowed on users and roles.
+`IdentityManagerMetadata` defines the operations and properties allowed on users and roles via its two properties:
 
-For users it indicates:
-* If users can be created
-* If users can be deleted
-* If claims are allowed in the user interface and API
-* The `PropertyMetadata` when creating users
-* The `PropertyMetadata` when editing users
+* `UserMetadata`
+   * `SupportsCreate` : Flag to allow users to be created
+   * `SupportsDelete` : Flag to allow users to be deleted
+   * `SupportsClaims` : Flag to allow claims to be used 
+   * `CreateProperties` : The `PropertyMetadata` for creating users
+   * `UpdateProperties` : The `PropertyMetadata` when editing users
 
-And for roles, it indicates:
-* If roles can be created
-* If roles can be deleted
-* The `PropertyMetadata` when creating roles
-* The `PropertyMetadata` when editing roles
-* The role claim type to use from the user's claims collection
+* `RoleMetadata`
+   * `SupportsCreate` : Flag to allow roles to be created
+   * `SupportsDelete` : Flag to allow roles to be deleted
+   * `RoleClaimType` : The role claim type to use from the user's claims collection
+   * `CreateProperties` : The `PropertyMetadata` for creating roles
+   * `UpdateProperties` : The `PropertyMetadata` when editing roles
