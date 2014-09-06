@@ -8,6 +8,8 @@ It is a generic class and expects generic arguments for the user class its prima
 
 The `AspNetIdentityManagerService` can automatically generate the necessary metadata to drive IdentityManager for the standard properties used in ASP.NET Identity such as username, password, email and phone. In addition, there is a constructor parameter `includeAccountProperties` (which defaults to `true`) that will also generate the metadata for the properties of the user class being used.
 
+If more customization is needed, then there is an overloaded constructor that provides a delegate to create the metadata. Within this delegate it's possible to use the `AspNetIdentityManagerService.GetStandardMetadata` to create the default metadata which can then be customized as needed.
+
 #### Service factory
 
 To integrate into the `IdentityManagerConfiguration`, a factory that instantiates the `AspNetIdentityManagerService` is needed, as such:
