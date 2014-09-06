@@ -7,5 +7,6 @@
    * [Users](https://github.com/thinktecture/Thinktecture.IdentityManager/wiki/Users)
    * [Roles](https://github.com/thinktecture/Thinktecture.IdentityManager/wiki/Roles)
    * [Metadata](https://github.com/thinktecture/Thinktecture.IdentityManager/wiki/Metadata)
+      * [PropertyMetadata](https://github.com/thinktecture/Thinktecture.IdentityManager/wiki/PropertyMetadata)
    * [MembershipReboot](https://github.com/thinktecture/Thinktecture.IdentityManager/wiki/MembershipReboot-IdentityManagerService)
    * [ASP.NET Identity](https://github.com/thinktecture/Thinktecture.IdentityManager/wiki/ASP.NET-Identity-IdentityManagerService)
