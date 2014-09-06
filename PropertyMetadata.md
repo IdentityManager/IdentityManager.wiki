@@ -13,7 +13,15 @@ The `PropertyMetadata` class models the metadata for a property in IdentityManag
    * `Boolean`
 * `Name` : Display name for the property.
 
-An instance of `PropertyMetadata` can be created to model a property and when a value is being set from IdentityManager the type and value will be passed into the `SetUserPropertyAsync` or `SetRolePropertyAsync`  (depending upon the context) on the `IIdentityManagerService`. The implementation would then perform the necessary steps to set this value in the underlying identity management system.
+#### Editing property values
+
+The `PropertyMetadata` drives the user interface and RESTful API of IdentityManager for the properties of users and roles. The `PropertyMetadata` is used to display the properties and allow editing and validation of those properties.
+
+When a value for a property is to be assigned, the `SetUserPropertyAsync` or `SetRolePropertyAsync` (depending upon the context) API on the `IIdentityManagerService` will be invoked. The _subject_, property _type_ and _value_ will be passed as parameters and it's up to the implementation to perform the necessary steps to set this value in the underlying identity management system.
+
+#### PropertyMetadataExtensions and ExecutablePropertyMetadata
+
+The basic implementation of an `IIdentityManagerService` would need to check the property `type` when it's being assigned and then act accordingly. Given that many of these properties will map to a property on an class or to some custom logic, there are some extension methods on the `PropertyMetadata` to make it more convenient to map the value to be updated. These extension methods are `TrySet` and `TryGet`. These are only available for a `PropertyMetadata` that derives from `ExecutablePropertyMetadata` and IdentityManager provides two implementations: `ReflectedPropertyMetadata` and `ExpressionPropertyMetadata`.
 
 #### ReflectedPropertyMetadata
 
