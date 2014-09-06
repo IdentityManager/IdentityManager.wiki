@@ -6,6 +6,14 @@ A role in IdentityManager is assumed to have a unique identifier (known as the _
 
 Roles can also contain [properties](https://github.com/thinktecture/Thinktecture.IdentityManager/wiki/Properties), but do not have claims.
 
+#### RoleSummary
+
+When querying roles via `QueryRolesAsync`, the role summary information is returned as the `RoleSummary` class on the `QueryResult`. 
+
+#### RoleDetail
+
+When getting a role via `GetRoleAsync`, the role's detailed information is returned as the `RoleDetail` class, which contains the properties.
+
 #### Roles and Users
 
 Roles are not treated in any special way on users. Rather, roles are simply a type of claim and as such as treated as such by the `IIdentityManagerService` interface semantics.
