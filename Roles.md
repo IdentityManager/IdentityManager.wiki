@@ -12,7 +12,7 @@ When querying roles via `QueryRolesAsync`, the role summary information is retur
 
 #### RoleDetail
 
-When getting a role via `GetRoleAsync`, the role's detailed information is returned as the `RoleDetail` class, which contains the properties.
+When getting a role via `GetRoleAsync`, the role's detailed information is returned as the `RoleDetail` class, which contains the [_properties_](https://github.com/thinktecture/Thinktecture.IdentityManager/wiki/Properties).
 
 #### Roles and Users
 
