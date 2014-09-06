@@ -44,6 +44,24 @@ Roles can also contain properties (as described above), but do not have claims.
 
 Roles are not treated in any special way on users. Rather, roles are simply a type of claim and as such as treated as such by the `IIdentityManagerService` interface semantics. The user interface, though, does treat roles separately: when editing a user a separate roles tab will be displayed. It will list all of the role definitions as defined by the roles from the `IIdentityManagerService`, and then will enable/disable the associated checkbox if the user has a role claim for the corresponding role. When the value is changed, then the role claim is added or removed via the claim API on the `IIdentityManagerService`.
 
+##### Metadata
+
+Metadata defines the operations and properties allowed on users and roles.
+
+For users it indicates:
+* If users can be created
+* If users can be deleted
+* If claims are allowed in the user interface and API
+* The `PropertyMetadata` when creating users
+* The `PropertyMetadata` when editing users
+
+And for roles, it indicates:
+* If roles can be created
+* If roles can be deleted
+* The `PropertyMetadata` when creating roles
+* The `PropertyMetadata` when editing roles
+* The role claim type to use from the user's claims collection
+
 #### APIs
 
 There are three types of APIs that the `IIdentityManagerService` interface is comprised of:
