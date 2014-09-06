@@ -1,6 +1,6 @@
 ### MembershipReboot IdentityManagerService
 
-The `MembershipRebootIdentityManagerService` is an implementation of `IIdentityManagerService` and is designed to integrate with MembershipReboot. 
+The `MembershipRebootIdentityManagerService` is an implementation of `IIdentityManagerService` and is designed to integrate with [MembershipReboot](https://github.com/brockallen/BrockAllen.MembershipReboot/). 
 
 It is a generic class and expects generic arguments for the user account and group types. The constructor then accepts  `UserAccountService`, `IUserAccountQuery`, `GroupService` and `IGroupQuery` parameters. 
 
