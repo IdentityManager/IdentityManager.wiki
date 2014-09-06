@@ -5,6 +5,8 @@
    * [Security Configuration](https://github.com/thinktecture/Thinktecture.IdentityManager/wiki/Security-Configuration)
 * [IdentityManagerService](https://github.com/thinktecture/Thinktecture.IdentityManager/wiki/IdentityManagerService)
    * [Users](https://github.com/thinktecture/Thinktecture.IdentityManager/wiki/Users)
+      * [Claims](https://github.com/thinktecture/Thinktecture.IdentityManager/wiki/Claims)
+      * [Properties](https://github.com/thinktecture/Thinktecture.IdentityManager/wiki/Properties)
    * [Roles](https://github.com/thinktecture/Thinktecture.IdentityManager/wiki/Roles)
    * [Metadata](https://github.com/thinktecture/Thinktecture.IdentityManager/wiki/Metadata)
       * [PropertyMetadata](https://github.com/thinktecture/Thinktecture.IdentityManager/wiki/PropertyMetadata)
