@@ -1,4 +1,7 @@
-### [MembershipReboot IdentityManagerService](https://github.com/thinktecture/Thinktecture.IdentityManager.MembershipReboot)
+### MembershipReboot IdentityManagerService
+
+_[MembershipReboot IdentityManagerService repository](https://github.com/thinktecture/Thinktecture.IdentityManager.MembershipReboot)_
+
 
 The `MembershipRebootIdentityManagerService` is an implementation of `IIdentityManagerService` and is designed to integrate with [MembershipReboot](https://github.com/brockallen/BrockAllen.MembershipReboot/). 
 
