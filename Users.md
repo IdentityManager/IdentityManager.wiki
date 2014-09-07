@@ -10,4 +10,4 @@ These values are used when displaying the list of users. When querying users via
 
 In addition to the values described above, users will contain additional data which is categorized in two ways: [_claims_](https://github.com/thinktecture/Thinktecture.IdentityManager/wiki/Claims) and [_properties_](https://github.com/thinktecture/Thinktecture.IdentityManager/wiki/Properties).
 
-When getting a user via `GetUserAsync`, the user's detailed information is returned as the `UserDetail` class, which contains these [_claims_] and [_properties_].
+When getting a user via `GetUserAsync`, the user's detailed information is returned as the `UserDetail` class, which contains these _claims_ and _properties_.
