@@ -14,4 +14,4 @@ These values are used when displaying the list of roles. When querying roles via
 
 Roles can also contain [properties](https://github.com/thinktecture/Thinktecture.IdentityManager/wiki/Properties), but do not have claims.
 
-When getting a role via `GetRoleAsync`, the role's detailed information is returned as the `RoleDetail` class, which contains the [_properties_].
+When getting a role via `GetRoleAsync`, the role's detailed information is returned as the `RoleDetail` class, which contains the _properties_.
