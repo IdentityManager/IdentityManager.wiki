@@ -4,7 +4,7 @@
 
 A user in IdentityManager is assumed to have a unique identifier (known as the _subject_), optionally a _username_ (the value used to authenticate), and optionally a display name (known simply as _name_). All of these data types are determined by the identity management library, but are modeled as `string` in IdentityManager for flexibility.
 
-When displaying the list of users these values are returned as the `UserSummary` class on the `QueryResult` from the the `QueryUsersAsync` API on the identity manager service.
+These values are used when displaying the list of users. When querying users via `QueryUsersAsync`, the user summary information is returned as the `UserSummary` class on the `QueryResult`.
 
 #### UserDetail
 
