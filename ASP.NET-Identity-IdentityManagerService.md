@@ -1,6 +1,6 @@
 ### ASP.NET Identity IdentityManagerService
 
-[ASP.NET Identity IdentityManagerService repository](https://github.com/thinktecture/Thinktecture.IdentityManager.AspNetIdentity)
+_[ASP.NET Identity IdentityManagerService repository](https://github.com/thinktecture/Thinktecture.IdentityManager.AspNetIdentity)_
 
 The `AspNetIdentityManagerService` is an implementation of `IIdentityManagerService` and is designed to integrate with ASP.NET Identity. 
 
