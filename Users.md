@@ -1,5 +1,7 @@
 ### Users
 
+A user represents the identity data that IdentityManager is designed to manage.
+
 #### UserSummary
 
 A user in IdentityManager is assumed to have a unique identifier (known as the _subject_), optionally a _username_ (the value used to authenticate), and optionally a display name (known simply as _name_). All of these data types are determined by the identity management library, but are modeled as `string` in IdentityManager for flexibility.
