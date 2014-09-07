@@ -1,6 +1,8 @@
 ### IdentityManagerService
 
-The `IIdentityManagerService` interface abstracts the identity management library that IdentityManager will use. It is configured via the `IdentityManagerFactory` function on the `IdentityManagerConfiguration` and is requested on each HTTP request into IdentityManager. If the returned IIdentityManagerService also implements IDisposable then Dispose will be invoked at the end of the request.
+The `IIdentityManagerService` interface abstracts the identity management library that IdentityManager will use.
+
+The `IIdentityManagerService` is configured via the `IdentityManagerFactory` function on the `IdentityManagerConfiguration` and is requested on each HTTP request into IdentityManager. If the returned `IIdentityManagerService` also implements `IDisposable` then `Dispose` will be invoked at the end of the request.
 
 #### Design
 
