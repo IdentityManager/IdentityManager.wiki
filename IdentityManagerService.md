@@ -8,7 +8,7 @@ The design of the `IIdentityManagerService` interface revolves around [users](ht
 
 The users are the identities to be managed with IdentityManager. 
 
-The roles in IdentityManager are role definitions and are optional. Role definitions simply provide a convenience in the user interface to populate a list when editing a user.
+The roles in IdentityManager are role definitions and are optional. Role definitions simply provide a convenience in the user interface to populate a list of role claims when editing a user.
 
 Metadata provides information about which operations are allowed on users and roles (create/delete) and what data the users and roles support (for editing and validation). This metadata drives the IdentityManager user interface as well as the RESTful API.
 
