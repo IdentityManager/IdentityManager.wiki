@@ -23,7 +23,7 @@ The `OAuth2Configuration` contains:
 * `SigningKey` : The symmetric signing key used to sign the token. 
 * `SigningCert` : The asymmetric signing key used to sign the token. 
 * `PersistToken` : Flag to indicate if the access token should be stored in local storage in the browser.
-* `AutomaticallyRenewToken` : Flag to indicate if the access token should be automatically renewed as the expiration approaches. This is performed with an `<iframe>` in the browser back to the authorization server.
+* `AutomaticallyRenewToken` : Flag to indicate if the access token should be automatically renewed as the expiration approaches. This is performed with an `<iframe>` in the browser to contact the authorization server.
 
 All properties are required, except only one of `SigningKey` or `SigningCert` is needed.
 
