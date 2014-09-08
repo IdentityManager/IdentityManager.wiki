@@ -22,8 +22,8 @@ The `OAuth2Configuration` contains:
 * `Issuer` : The identifier of OAuth2 authorization server to trust.
 * `SigningKey` : The symmetric signing key used to sign the token. 
 * `SigningCert` : The asymmetric signing key used to sign the token. 
-* `PersistToken` : If the access token should be stored in local storage in the browser.
-* `AutomaticallyRenewToken` : If the access token should be automatically renewed as the expiration approaches. This is performed with an `<iframe>` in the browser back to the authorization server.
+* `PersistToken` : Flag to indicate if the access token should be stored in local storage in the browser.
+* `AutomaticallyRenewToken` : Flag to indicate if the access token should be automatically renewed as the expiration approaches. This is performed with an `<iframe>` in the browser back to the authorization server.
 
 All properties are required, except only one of `SigningKey` or `SigningCert` is needed.
 
