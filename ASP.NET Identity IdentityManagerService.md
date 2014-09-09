@@ -1,6 +1,18 @@
-### ASP.NET Identity IdentityManagerService
+### Thinktecture IdentityManager ASP.NET Identity
 
-_[ASP.NET Identity IdentityManagerService repository](https://github.com/thinktecture/Thinktecture.IdentityManager.AspNetIdentity)_
+Thinktecture IdentityManager ASP.NET Identity is an IdentityManagerService implementation for Thinktecture IdentityManager that uses ASP.NET Identity as the identity management system.
+
+The code repository and sample host is available _[here](https://github.com/thinktecture/Thinktecture.IdentityManager.AspNetIdentity)_.
+
+#### Installing
+
+You can either clone the code and sample host from the repository above, or you can install the NuGet via:
+
+```
+PM> Install-Package Thinktecture.IdentityManager.AspNetIdentity -Pre 
+```
+
+#### ASP.NET Identity IdentityManagerService
 
 The `AspNetIdentityManagerService` is an implementation of `IIdentityManagerService` and is designed to integrate with ASP.NET Identity. 
 
