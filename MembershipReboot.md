@@ -1,7 +1,18 @@
-### MembershipReboot IdentityManagerService
+### Thinktecture IdentityManager MembershipReboot
 
-_[MembershipReboot IdentityManagerService repository](https://github.com/thinktecture/Thinktecture.IdentityManager.MembershipReboot)_
+Thinktecture IdentityManager MembershipReboot is an IdentityManagerService implementation for Thinktecture IdentityManager that uses MembershipReboot as the identity management system.
 
+The code repository and sample host is available _[here](https://github.com/thinktecture/Thinktecture.IdentityManager.MembershipReboot)_.
+
+#### Installing
+
+You can either clone the code and sample host from the repository above, or you can install the NuGet via:
+
+```
+PM> Install-Package Thinktecture.IdentityManager.MembershipReboot -Pre 
+```
+
+#### MembershipReboot IdentityManagerService
 
 The `MembershipRebootIdentityManagerService` is an implementation of `IIdentityManagerService` and is designed to integrate with [MembershipReboot](https://github.com/brockallen/BrockAllen.MembershipReboot/). 
 
