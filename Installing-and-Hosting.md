@@ -22,3 +22,14 @@ public class Startup
     }
 }
 ```
+
+#### Hosting in IIS and RAMMFAR
+
+The files for the web pages are served up as embedded assets within the IdentityManager assembly itself. When hosting in IIS or IIS Express to allow these files to be served RAMMFAR (_runAllManagedModulesForAllRequests_) needs to be enabled in web.config:
+
+```
+<system.webServer>
+  <modules runAllManagedModulesForAllRequests="true">
+  </modules>
+</system.webServer>
+```
