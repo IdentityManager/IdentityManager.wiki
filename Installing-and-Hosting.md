@@ -23,6 +23,22 @@ public class Startup
 }
 ```
 
+To run IdentityManager under a specific path, you can use the `IAppBuilder.Map` method:
+
+
+```
+public class Startup
+{
+    public void Configuration(IAppBuilder app)
+    {
+        var config = new IdentityManagerConfiguration {
+            // configuration values in here
+        };
+        app.Map("/idm", _ => { _.UseIdentityManager(config); });
+    }
+}
+```
+
 #### Hosting in IIS and RAMMFAR
 
 The files for the web pages are served up as embedded assets within the IdentityManager assembly itself. When hosting in IIS or IIS Express to allow these files to be served RAMMFAR (_runAllManagedModulesForAllRequests_) needs to be enabled in web.config:
