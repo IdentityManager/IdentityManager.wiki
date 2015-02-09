@@ -31,10 +31,10 @@ public class Startup
 {
     public void Configuration(IAppBuilder app)
     {
-        var config = new IdentityManagerConfiguration {
+        var options = new IdentityManagerOptions {
             // configuration values in here
         };
-        app.Map("/idm", _ => { _.UseIdentityManager(config); });
+        app.Map("/idm", _ => { _.UseIdentityManager(options); });
     }
 }
 ```
