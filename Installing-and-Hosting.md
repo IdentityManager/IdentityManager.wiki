@@ -1,9 +1,9 @@
 ### Installing IdentityManager
 
-IdentityManager is [available on NuGet](https://www.nuget.org/packages/Thinktecture.IdentityManager) and can be installed via:
+IdentityManager is [available on NuGet](https://www.nuget.org/packages/IdentityManager) and can be installed via:
 
 ```
-PM> Install-Package Thinktecture.IdentityManager -Pre
+PM> Install-Package IdentityManager -Pre
 ```
 
 ### Hosting IdentityManager
