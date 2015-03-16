@@ -2,7 +2,7 @@
 
 Roles, in IdentityManager, act as role definitions. They allow an administrator to define a set of roles that a user might be in and this is used as a convenience in the IdentityManager user interface. This is used simply to provide an easy to use checkbox list to add/remove role claims to/from users.
 
-Roles follow a similar pattern to the design of [users](https://github.com/thinktecture/Thinktecture.IdentityManager/wiki/Users).
+Roles follow a similar pattern to the design of [users](https://github.com/IdentityManager/IdentityManager/wiki/Users).
 
 #### RoleSummary
 
@@ -12,6 +12,6 @@ These values are used when displaying the list of roles. When querying roles via
 
 #### RoleDetail
 
-Roles can also contain [properties](https://github.com/thinktecture/Thinktecture.IdentityManager/wiki/Properties), but do not have claims.
+Roles can also contain [properties](https://github.com/IdentityManager/IdentityManager/wiki/Properties), but do not have claims.
 
 When getting a role via `GetRoleAsync`, the role's detailed information is returned as the `RoleDetail` class, which contains the _properties_.
