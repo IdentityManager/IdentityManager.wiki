@@ -1,13 +1,9 @@
 ### Configuration
 
-`IdentityManagerConfiguration` provides properties for configuring IdentityManager. This includes:
+`IdentityManagerOptions` provides properties for configuring IdentityManager. This includes:
 
-* `IdentityManagerFactory` : Provides the factory function which is invoked per-HTTP request to create an instance of the `IIdentityManagerService`. The `IIdentityManagerService` is the main service to abstract the identity management store being used. If the returned `IIdentityManagerService` also implements `IDisposable` then `Dispose` will be invoked at the end of the request.
+* `Factory` : An instance of a `IdentityManagerServiceFactory` that provides IdentityManager with the implementations of the extensibility points within IdentityManager. 
 
-* `SecurityMode` : Enum to indicate the security mode of IdentityManager. Choices are `LocalMachine` where only requests running from `localhost` are allowed, or `OAuth2` where authentication is obtained from an OAuth2 authorization server 
-
-* `OAuth2Configuration` : Contains the information to establish trust to an OAuth2 authorization server. This is only needed when the `SecurityMode` is `OAuth2`.
-
-* `AdminRoleName` : Role name that the user must be in to grant access to IdentityManager. The role must be present in the OAuth2 access token.
+* `SecurityConfiguration` : Configures how users will authenticate with IdentityManager.
 
 * `DisableUserInterface` : Flag to disable the HTML user interface part of IdentityManager. This would be set if only the RESTful API is intended to be used.
