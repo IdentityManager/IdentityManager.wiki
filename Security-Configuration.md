@@ -22,9 +22,6 @@ Here is an example of using the Katana cookie authentication middleware as the m
 ```
 public void Configuration(IAppBuilder app)
 {
-    LogProvider.SetCurrentLogProvider(new TraceSourceLogProvider());
-            
-    JwtSecurityTokenHandler.InboundClaimTypeMap = new Dictionary<string, string>();
     app.UseCookieAuthentication(new Microsoft.Owin.Security.Cookies.CookieAuthenticationOptions
     {
         AuthenticationType = "Cookies"
