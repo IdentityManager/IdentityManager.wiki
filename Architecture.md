@@ -8,4 +8,4 @@ Currently, [MembershipReboot](https://github.com/IdentityManager/IdentityManager
 
 IdentityManager is designed as OWIN middleware and can be run in any OWIN host.
 
-The security model can be configured to only allow users running on the same machine or can be configured to trust a OAuth2 authorization server to authenticate and authorize users accessing IdentityManager.
+The security model can be configured to only allow users running on the same machine or can be configured to use any Katana based authentication middleware to authenticate users.
