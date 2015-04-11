@@ -1,30 +1,40 @@
 ### Security Configuration
 
-IdentityManager has two security modes: _LocalMachine_ and _OAuth2_.
+IdentityManager defines a `SecurityConfiguration` base class to configure how a user is to be authenticated. There are two main approaches:
 
-#### LocalMachine
+#### LocalhostSecurityConfiguration
 
-_LocalMachine_ only allows users that are accessing IdentityManager from the same machine (_localhost_). This is for the scenario where a developer or administrator does not need or want remote access to IdentityManager. Another use case is for when the identity database is empty and need to be initialized with the initial users (such as the initial administrator account).
+The `LocalhostSecurityConfiguration` is the default security configuration and allows users that are accessing IdentityManager from the same machine (_localhost_). This is for the scenario where a developer or administrator does not need or want remote access to IdentityManager. Another use case is for when the identity database is empty and need to be initialized with the initial users (such as the initial administrator account).
 
-#### OAuth2
+#### HostSecurityConfiguration
 
-_OAuth2_ is designed to allow users to login to IdentityManager from an OAuth2 authorization server. This allows an approach for proper authentication and authorization to IdentityManager. 
+`HostSecurityConfiguration` is designed to allow the hosting application to authenticate the user. IdentityManager will simply use the host-based authentication to identify the user.
 
-The OAuth2 implicit flow is used to obtain an access token from the client side JavaScript. The access token is then used to access the API of IdentityManager.
+The `HostSecurityConfiguration` contains:
+* `HostAuthenticationType` : The type of Katana authentication middleware to consult to identify the identity of the user.
+* `TokenExpiration` : The duration a user will remain logged into IdentityManager. Once this time is expired, then IdentityManager will consult the `HostAuthenticationType` again to authenticate the user. This defaults to `10` hours.
 
-To use the _OAuth2_ mode, it is necessary to configure the `OAuth2Configuration` and optionally the `AdminRoleName` configuration properties. 
+Here is an example of using the Katana cookie authentication middleware as the means by which to authenticate the user:
+```
+public void Configuration(IAppBuilder app)
+{
+    LogProvider.SetCurrentLogProvider(new TraceSourceLogProvider());
+            
+    JwtSecurityTokenHandler.InboundClaimTypeMap = new Dictionary<string, string>();
+    app.UseCookieAuthentication(new Microsoft.Owin.Security.Cookies.CookieAuthenticationOptions
+    {
+        AuthenticationType = "Cookies"
+    });
+            
+    var factory = new IdentityManagerServiceFactory();
 
-The `OAuth2Configuration` contains:
-* `AuthorizationUrl` : The URL of the OAuth2 authorization server's authorization endpoint.
-* `Scope` : The Scope to be requested that grants permission to use IdentityManager.
-* `ClientId` : The identifier for the IdentityManager user interface as the client application requesting access.
-* `Audience` : The audience to validate in the access token.
-* `Issuer` : The identifier of OAuth2 authorization server to trust.
-* `SigningKey` : The symmetric signing key used to sign the token. 
-* `SigningCert` : The asymmetric signing key used to sign the token. 
-* `PersistToken` : Flag to indicate if the access token should be stored in local storage in the browser.
-* `AutomaticallyRenewToken` : Flag to indicate if the access token should be automatically renewed as the expiration approaches. This is performed with an `<iframe>` in the browser to contact the authorization server.
-
-All properties are required, except only one of `SigningKey` or `SigningCert` is needed.
-
-`AdminRoleName` is the role name that the user must be in to use IdentityManger. This role must be in the access token. The default value is `IdentityManagerAdministrator`.
+    appUseIdentityManager(new IdentityManagerOptions
+    {
+        Factory = factory,
+        SecurityConfiguration = new HostSecurityConfiguration
+        {
+            HostAuthenticationType = "Cookies"
+        }
+    });
+}
+```
