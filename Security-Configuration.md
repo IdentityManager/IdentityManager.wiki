@@ -13,6 +13,10 @@ The `LocalhostSecurityConfiguration` is the default security configuration and a
 The `HostSecurityConfiguration` contains:
 * `HostAuthenticationType` : The type of Katana authentication middleware to consult to identify the identity of the user.
 * `TokenExpiration` : The duration a user will remain logged into IdentityManager. Once this time is expired, then IdentityManager will consult the `HostAuthenticationType` again to authenticate the user. This defaults to `10` hours.
+* `NameClaimType` : The claim type from the `HostAuthenticationType` that indicates the user's display name. Defaults to `name`.
+* `RoleClaimType` : The claim type from the `HostAuthenticationType` that indicates the user's role. Defaults to `role`.
+* `AdminRoleName` : The role that the user must be in to use IdentityManager. Defaults to `IdentityManagerAdministrator`.
+
 
 Here is an example of using the Katana cookie authentication middleware as the means by which to authenticate the user:
 ```
