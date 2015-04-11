@@ -8,7 +8,7 @@ The `LocalhostSecurityConfiguration` is the default security configuration and a
 
 #### HostSecurityConfiguration
 
-`HostSecurityConfiguration` is designed to allow the hosting application to authenticate the user. IdentityManager will simply use the host-based authentication to identify the user.
+`HostSecurityConfiguration` is designed to allow the hosting application to authenticate the user using any means it needs to (e.g. cookies). IdentityManager will simply use the host-based authentication to identify the user.
 
 The `HostSecurityConfiguration` contains:
 * `HostAuthenticationType` : The type of Katana authentication middleware to consult to identify the identity of the user.
