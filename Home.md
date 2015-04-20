@@ -17,6 +17,11 @@ Second, there is the code and in-memory sample: https://github.com/IdentityManag
 
 Third, there is this wiki with documentation: https://github.com/IdentityManager/IdentityManager/wiki
 
+#### More Videos
+
+* [Setting up ASP.NET Identity](https://vimeo.com/125426951)
+* [Security and IdentityManager](https://vimeo.com/125427106)
+
 #### Feedback
 
 Please provide feedback, enhancement requests and bug reports to the issue tracker: 
