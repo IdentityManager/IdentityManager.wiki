@@ -11,7 +11,6 @@ The `PropertyMetadata` class models the metadata for a property in IdentityManag
    * `Url`
    * `Number`
    * `Boolean`
-* `Name` : Display name for the property.
 
 #### Editing property values
 
